@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import Button from "./common/Button";
 
 const NavBar = () => {
     return (
@@ -39,12 +40,9 @@ const NavBar = () => {
                 </div>
 
 
-                <Link
-                    to="/booking"
-                    className="hidden md:block bg-[#A17B50] text-white px-6 py-3 text-xs tracking-wider hover:bg-[#80603D] transition"
-                >
+                <Button to="/booking">
                     BOOK NOW
-                </Link>
+                </Button>
 
             </div>
         </nav>
