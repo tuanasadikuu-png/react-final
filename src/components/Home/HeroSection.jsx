@@ -1,6 +1,7 @@
 
-import { Link } from "react-router-dom";
+
 import heroImage from "../../assets/images/hero-image.jpg";
+import Button from "../common/Button";
 
 const HeroSection = () => {
     return (
@@ -29,20 +30,15 @@ const HeroSection = () => {
 
                     <div className="flex flex-wrap gap-4 pt-4">
 
-                        <Link
-                            to="/booking"
-                            className="bg-[#A17B50] text-white px-8 py-4 text-sm tracking-wider hover:bg-[#80603D] transition"
-                        >
-                            BOOK APPOINTMENT
-                        </Link>
+                        <div className="flex flex-wrap gap-4 pt-4">
+                            <Button to="/booking">
+                                BOOK APPOINTMENT
+                            </Button>
 
-                        <Link
-                            to="/services"
-                            className="border border-[#A17B50] text-[#A17B50] px-8 py-4 text-sm tracking-wider hover:bg-[#A17B50] hover:text-white transition"
-                        >
-                            OUR SERVICES
-                        </Link>
-
+                            <Button to="/services" variant="secondary">
+                                OUR SERVICES
+                            </Button>
+                        </div>
                     </div>
                 </div>
 
