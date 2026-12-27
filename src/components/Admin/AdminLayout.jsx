@@ -1,6 +1,6 @@
 import React from "react";
 import AdminSidebar from "./AdminSidebar";
-
+import AdminHeader from "./AdminHeader";
 function AdminLayout() {
     return (
         <div className="min-h-screen bg-[#f8f5ef] flex">
@@ -9,7 +9,7 @@ function AdminLayout() {
 
             <main className="flex-1">
 
-                <header className="bg-white px-8 py-6 shadow-sm">
+                <AdminHeader className="bg-white px-8 py-6 shadow-sm">
                     <h1 className="text-2xl font-serif text-[#49382e]">
                         Admin Panel
                     </h1>
@@ -17,7 +17,7 @@ function AdminLayout() {
                     <p className="text-sm text-[#81746a] mt-1">
                         Welcome to Studio Aksa administration
                     </p>
-                </header>
+                </AdminHeader>
 
                 <section className="p-8">
                     <div className="bg-white rounded-xl p-8 shadow-sm">
