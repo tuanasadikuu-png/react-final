@@ -1,4 +1,5 @@
 import React from "react";
+import AdminStatsCards from "./AdminStatsCards";
 import {
     CalendarDays,
     ClipboardList,
@@ -36,7 +37,7 @@ function AdminOverview() {
                 </Link>
 
             </div>
-
+            <AdminStatsCards />
             {/* Quick Actions */}
             <div className="mb-8">
                 <p className="text-[#a8895c] uppercase tracking-[3px] text-xs mb-3">
