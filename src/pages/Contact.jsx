@@ -1,12 +1,12 @@
 import React from 'react'
+import ContactHero from '../components/contact/ContactHero'
 
 function Contact() {
     return (
-        <div>
-            <h1>Contact Us</h1>
-            <p>Have questions? Get in touch with us!</p>
-        </div>
-    )
+        <>
+            <ContactHero />
+        </>
+    );
 }
 
-export default Contact
+export default Contact;
