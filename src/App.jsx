@@ -10,6 +10,8 @@ import Booking from './pages/Booking'
 import AdminDashboard from './pages/AdminDashboard'
 import Register from './pages/Register'
 import Login from './pages/Login'
+import AdminLogin from './pages/AdminLogin'
+
 
 function App() {
   return (
@@ -17,6 +19,7 @@ function App() {
       <NavBar />
       <main>
         <Routes>
+          <Route path="/adminLogin" element={<AdminLogin />} />
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
