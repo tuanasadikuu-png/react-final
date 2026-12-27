@@ -1,25 +1,11 @@
 import React from "react";
+import AdminSidebar from "./AdminSidebar";
 
 function AdminLayout() {
     return (
         <div className="min-h-screen bg-[#f8f5ef] flex">
 
-            <aside className="w-64 bg-[#49382e] text-white p-6 hidden md:block">
-                <h2 className="text-2xl font-serif text-[#c5a477]">
-                    Studio Aksa
-                </h2>
-
-                <p className="text-sm text-[#d4c7b8] mt-2">
-                    Admin Dashboard
-                </p>
-
-                <div className="mt-10 space-y-4 text-sm">
-                    <p>Dashboard</p>
-                    <p>Bookings</p>
-                    <p>Calendar</p>
-                    <p>Settings</p>
-                </div>
-            </aside>
+            <AdminSidebar />
 
             <main className="flex-1">
 
