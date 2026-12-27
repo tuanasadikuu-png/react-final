@@ -1,6 +1,7 @@
 import React from "react";
 import AdminSidebar from "./AdminSidebar";
 import AdminHeader from "./AdminHeader";
+import AdminOverview from "./AdminOverview";
 function AdminLayout() {
     return (
         <div className="min-h-screen bg-[#f8f5ef] flex">
@@ -19,7 +20,7 @@ function AdminLayout() {
                     </p>
                 </AdminHeader>
 
-                <section className="p-8">
+                <AdminOverview className="p-8">
                     <div className="bg-white rounded-xl p-8 shadow-sm">
                         <h2 className="text-xl font-serif text-[#49382e]">
                             Dashboard Overview
@@ -29,7 +30,7 @@ function AdminLayout() {
                             Manage your salon appointments and daily activities.
                         </p>
                     </div>
-                </section>
+                </AdminOverview>
 
             </main>
         </div>
