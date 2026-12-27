@@ -8,6 +8,7 @@ import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
 import Booking from './pages/Booking'
 import AdminDashboard from './pages/AdminDashboard'
+import Register from './pages/Register'
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/booking" element={<Booking />} />
           <Route path="/admin" element={<AdminDashboard />} />
+          <Route path="/register" element={<Register />} />
         </Routes>
       </main>
     </>
