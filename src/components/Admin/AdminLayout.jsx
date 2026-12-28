@@ -1,36 +1,27 @@
+
+
 import React from "react";
+import { Outlet } from "react-router-dom";
 import AdminSidebar from "./AdminSidebar";
 import AdminHeader from "./AdminHeader";
-import AdminOverview from "./AdminOverview";
+
 function AdminLayout() {
     return (
         <div className="min-h-screen bg-[#f8f5ef] flex">
 
+            {/* Sidebar */}
             <AdminSidebar />
 
-            <main className="flex-1">
+            {/* Main Content */}
+            <main className="flex-1 min-w-0">
 
-                <AdminHeader className="bg-white px-8 py-6 shadow-sm">
-                    <h1 className="text-2xl font-serif text-[#49382e]">
-                        Admin Panel
-                    </h1>
+                {/* Header */}
+                <AdminHeader />
 
-                    <p className="text-sm text-[#81746a] mt-1">
-                        Welcome to Studio Aksa administration
-                    </p>
-                </AdminHeader>
-
-                <AdminOverview className="p-8">
-                    <div className="bg-white rounded-xl p-8 shadow-sm">
-                        <h2 className="text-xl font-serif text-[#49382e]">
-                            Dashboard Overview
-                        </h2>
-
-                        <p className="text-[#81746a] mt-3">
-                            Manage your salon appointments and daily activities.
-                        </p>
-                    </div>
-                </AdminOverview>
+                {/* Pages */}
+                <div className="p-4 md:p-8">
+                    <Outlet />
+                </div>
 
             </main>
         </div>
@@ -38,3 +29,4 @@ function AdminLayout() {
 }
 
 export default AdminLayout;
+

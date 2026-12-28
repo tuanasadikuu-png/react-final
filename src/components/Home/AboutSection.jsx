@@ -5,7 +5,7 @@ function AboutSection() {
 
             <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
 
-                {/* Left Side */}
+
                 <div className="w-full md:w-1/2 flex justify-center">
                     <div className="border border-[#B89B72] w-52 h-52 flex items-center justify-center rounded-full">
                         <span className="text-[#B89B72] text-8xl font-serif">
