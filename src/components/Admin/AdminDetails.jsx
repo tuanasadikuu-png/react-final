@@ -1,4 +1,5 @@
 import React from "react";
+import AdminBookingStatus from "./AdminBookingStatus";
 import {
     ArrowLeft,
     CalendarDays,
@@ -26,6 +27,7 @@ function AdminDetails() {
 
     return (
         <div className="min-h-screen bg-[#f8f5ef] p-6 md:p-8">
+            <AdminBookingStatus />
             <div className="max-w-5xl mx-auto">
 
                 <Link
