@@ -11,6 +11,7 @@ import AdminDashboard from './pages/AdminDashboard'
 import Register from './pages/Register'
 import Login from './pages/Login'
 import AdminLogin from './pages/AdminLogin'
+import AdminDetails from './components/Admin/AdminDetails'
 
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
       <main>
         <Routes>
           <Route path="/adminLogin" element={<AdminLogin />} />
+          <Route path="/admindetails" element={<AdminDetails />} />
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
