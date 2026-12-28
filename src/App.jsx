@@ -1,5 +1,5 @@
 import React from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 
 // Website Pages
 import Home from "./pages/Home";
@@ -20,9 +20,18 @@ import AdminDetails from "./components/Admin/AdminDetails";
 import AdminCalendar from "./components/Admin/AdminCalendar";
 import AdminBookingTable from "./components/Admin/AdminBookingTable"
 import AdminCustomers from "./components/Admin/AdminCustomers"
-
+import AdminSettings from "./components/Admin/AdminSettings"
 // Admin Pages
 import AdminLogin from "./pages/AdminLogin";
+function AdminProtectedRoute({ children }) {
+  const isAdmin = sessionStorage.getItem("isAdmin") === "true";
+
+  if (!isAdmin) {
+    return <Navigate to="/admin-login" replace />;
+  }
+
+  return children;
+}
 
 function App() {
   return (
@@ -41,12 +50,13 @@ function App() {
 
       <Route path="/admin-login" element={<AdminLogin />} />
 
-      <Route path="/admin" element={<AdminLayout />}>
+      <Route path="/admin" element={<AdminProtectedRoute><AdminLayout /></AdminProtectedRoute>}>
         <Route index element={<AdminOverview />} />
         <Route path="booking-details" element={<AdminDetails />} />
         <Route path="calendar" element={<AdminCalendar />} />
         <Route path="bookings" element={<AdminBookingTable />} />
         <Route path="customers" element={<AdminCustomers />} />
+        <Route path="settings" element={<AdminSettings />} />
       </Route>
 
 
