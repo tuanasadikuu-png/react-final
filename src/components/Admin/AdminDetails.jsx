@@ -1,5 +1,5 @@
 import React from "react";
-import AdminBookingStatus from "./AdminBookingStatus";
+
 import {
     ArrowLeft,
     CalendarDays,
@@ -11,6 +11,7 @@ import {
     MessageSquare,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import AdminBookingStatus from "./AdminBookingStatus";
 
 function AdminDetails() {
     const booking = {
@@ -27,8 +28,9 @@ function AdminDetails() {
 
     return (
         <div className="min-h-screen bg-[#f8f5ef] p-6 md:p-8">
-            <AdminBookingStatus />
-            <div className="max-w-5xl mx-auto">
+
+            <div className="max-w-5xl mx-auto"
+            >
 
                 <Link
                     to="/admin"
@@ -176,6 +178,7 @@ function AdminDetails() {
                     </div>
 
                 </div>
+                <AdminBookingStatus />
             </div>
         </div>
     );

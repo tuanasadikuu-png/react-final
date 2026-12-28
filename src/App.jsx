@@ -21,7 +21,7 @@ function App() {
       <main>
         <Routes>
           <Route path="/adminLogin" element={<AdminLogin />} />
-          <Route path="/admindetails" element={<AdminDetails />} />
+          <Route path="/admin/details" element={<AdminDetails />} />
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />

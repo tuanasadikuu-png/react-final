@@ -1,5 +1,6 @@
 import React from "react";
 import { Eye } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const bookings = [
     {
@@ -124,13 +125,14 @@ function AdminBookingsTable() {
                                 </td>
 
                                 <td className="py-5 px-3">
-                                    <button
-                                        type="button"
-                                        title="View booking"
+                                    <Link
+                                        to="/admin/details"
+                                        title="View Details"
+
                                         className="p-2 rounded-lg text-[#a8895c] hover:bg-[#f5efe6] transition"
                                     >
                                         <Eye size={18} />
-                                    </button>
+                                    </Link>
                                 </td>
                             </tr>
                         ))}
