@@ -10,6 +10,7 @@ import Booking from "./pages/Booking";
 import Contact from "./pages/Contact";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
+import NavBar from "./components/NavBar";
 
 
 // Admin Components
@@ -18,6 +19,7 @@ import AdminOverview from "./components/Admin/AdminOverview";
 import AdminDetails from "./components/Admin/AdminDetails";
 import AdminCalendar from "./components/Admin/AdminCalendar";
 import AdminBookingTable from "./components/Admin/AdminBookingTable"
+import AdminCustomers from "./components/Admin/AdminCustomers"
 
 // Admin Pages
 import AdminLogin from "./pages/AdminLogin";
@@ -25,28 +27,29 @@ import AdminLogin from "./pages/AdminLogin";
 function App() {
   return (
     <Routes>
-      {/* Website Routes */}
-      <Route path="/" element={<Home />} />
-      <Route path="/about" element={<About />} />
-      <Route path="/services" element={<Services />} />
-      <Route path="/gallery" element={<Gallery />} />
-      <Route path="/booking" element={<Booking />} />
-      <Route path="/contact" element={<Contact />} />
-      <Route path="/login" element={<Login />} />
-      <Route path="/register" element={<Register />} />
 
-      {/* Admin Login */}
+      <Route path="/" element={<><NavBar /><Home /></>} />
+      <Route path="/about" element={<><NavBar /><About /></>} />
+      <Route path="/services" element={<><NavBar /><Services /></>} />
+      <Route path="/gallery" element={<><NavBar /><Gallery /></>} />
+      <Route path="/booking" element={<><NavBar /><Booking /></>} />
+      <Route path="/contact" element={<><NavBar /><Contact /></>} />
+      <Route path="/login" element={<><NavBar /><Login /></>} />
+      <Route path="/register" element={<><NavBar /><Register /></>} />
+
+
+
       <Route path="/admin-login" element={<AdminLogin />} />
 
-      {/* Admin Dashboard Routes */}
       <Route path="/admin" element={<AdminLayout />}>
         <Route index element={<AdminOverview />} />
         <Route path="booking-details" element={<AdminDetails />} />
         <Route path="calendar" element={<AdminCalendar />} />
         <Route path="bookings" element={<AdminBookingTable />} />
+        <Route path="customers" element={<AdminCustomers />} />
       </Route>
 
-      {/* Not Found */}
+
       <Route
         path="*"
         element={
