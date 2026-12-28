@@ -22,6 +22,7 @@ const NavBar = () => {
                         Home
                     </Link>
 
+
                     <Link to="/about" className="text-sm text-[#594A3D] hover:text-[#B08D57] transition">
                         About
                     </Link>
@@ -36,6 +37,19 @@ const NavBar = () => {
 
                     <Link to="/contact" className="text-sm text-[#594A3D] hover:text-[#B08D57] transition">
                         Contact
+                    </Link>
+                    <Link
+                        to="/login"
+                        className="px-5 py-2 rounded-full border border-[#A17B50] text-[#8B6B45] text-sm font-medium hover:bg-[#EDE2D3] transition duration-300"
+                    >
+                        Log In
+                    </Link>
+
+                    <Link
+                        to="/register"
+                        className="px-5 py-2 rounded-full bg-[#A17B50] text-white text-sm font-medium hover:bg-[#80613F] transition duration-300 shadow-sm"
+                    >
+                        Register
                     </Link>
                 </div>
 
